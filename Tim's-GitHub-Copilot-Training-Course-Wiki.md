@@ -1,5 +1,7 @@
 # Project Overview
 
+Feel free to visit the world's first Zoltar-authorized [Ye-Olde-Second-Page](second wiki page)!
+
 Welcome to the **Project Wiki**! This page provides a comprehensive guide to our project, including its features, installation steps, contribution guidelines, and more. Feel free to explore and contribute!
 
 ---
