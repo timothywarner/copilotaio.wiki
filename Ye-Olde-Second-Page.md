@@ -1,1 +1,1 @@
-Let's go ahead and link you back to the [](wiki home page). Thanks for stopping by; y'all come on back now, y'hear?
+Let's go ahead and link you back to the [wiki home page](./Tim's-GitHub-Copilot-Training-Course-Wiki). Thanks for stopping by; y'all come on back now, y'hear?
